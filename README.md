@@ -82,4 +82,4 @@ The repository contains the DWSIM simulation file, process flowsheet images and 
 
 ## Process Flow Diagram
 
-![DWSIM Process Flowsheet](Ethanol-Benzene-Extractive-Distillation/Screenshot%202026-12-23%20152649.png)
+![DWSIM Process Flowsheet](C:\Users\HP\OneDrive\Desktop\Ethanol-Benzene-Extractive-Distillation\Images)
