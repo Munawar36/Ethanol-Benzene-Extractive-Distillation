@@ -55,8 +55,8 @@ The flowsheet consists of:
 
 ### Ethanol Product
 
-- Reported ethanol mass fraction: 0.646
-- Reported ethanol concentration: 64.6 wt%
+- Reported ethanol mass fraction: 0.519
+- Reported ethanol concentration: 51.9 wt%
 
 Further investigation of ethanol product purity is required.
 
