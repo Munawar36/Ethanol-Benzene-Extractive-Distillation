@@ -80,6 +80,7 @@ This project demonstrates the application of extractive distillation, solvent re
 
 The repository contains the DWSIM simulation file, process flowsheet images and simulation results for reference and further study.
 
+
 ## Process Flow Diagram
 
-![DWSIM Process Flowsheet](C:\Users\HP\OneDrive\Desktop\Ethanol-Benzene-Extractive-Distillation\Images)
+![DWSIM Process Flowsheet](Ethanol-Benzene-Extractive-Distillation/Images/Screenshot%202026-12-23%20152649.png)
